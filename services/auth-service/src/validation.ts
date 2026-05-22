@@ -22,7 +22,7 @@ export function validateAuthRequest(request: AuthRequest): string[] {
   return errors;
 }
 
-function isValidIpAddress(ipAddress: string): boolean {
+export function isValidIpAddress(ipAddress: string): boolean {
   const parts = ipAddress.split(".");
 
   if (parts.length !== 4) {
