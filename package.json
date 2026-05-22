@@ -1,0 +1,22 @@
+{
+  "name": "bofa-devin-demo",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "services/auth-service"
+  ],
+  "scripts": {
+    "test": "npm --workspace services/auth-service test",
+    "test:coverage": "npm --workspace services/auth-service run test:coverage",
+    "typecheck": "npm --workspace services/auth-service run typecheck",
+    "lint": "npm --workspace services/auth-service run lint"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "eslint": "^8.57.1",
+    "typescript": "~5.5.4",
+    "@vitest/coverage-v8": "^2.1.9",
+    "vitest": "^2.1.9"
+  }
+}
